@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- FontAwesome 6.2.0 CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+        integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>BT Array</title>
+</head>
+
+<body>
+    <div class="container">
+        <h3>Yêu cầu người dùng nhập vào 1 giá trị => Xử lý thêm vào mảng và in ra mảng mới</h3>
+        <div class="form-group">
+            <p>Nhập vào 1 số n</p>
+            <input type="number" class="form-control w-50" id="soNhap" />
+            <button class="btn btn-success mt-2" id="btnThemSo">Thêm số</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua">
+        </div>
+        <hr>
+        <h3>Bài 1: Tổng số dương</h3>
+        <div class="form-group">
+            <button class="btn btn-success mt-2" id="btnTongSoDuong">Tính tổng số dương</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua1">
+        </div>
+        <hr>
+        <h3>Bài 2: Đếm số dương</h3>
+        <div class="form-group">
+            <button class="btn btn-success mt-2" id="btnDemSoDuong">Đếm số dương</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua2">
+        </div>
+        <hr>
+        <h3>Bài 3: Tìm số nhỏ nhất</h3>
+        <div class="form-group">
+            <button class="btn btn-success mt-2" id="btnSoNhoNhat">Tìm số nhỏ nhất</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua3">
+        </div>
+        <hr>
+        <h3>Bài 4: Tìm số dương nhỏ nhất</h3>
+        <div class="form-group">
+            <button class="btn btn-success mt-2" id="btnSoDuongNhoNhat">Tìm số dương nhỏ nhất</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua4">
+        </div>
+        <hr>
+        <h3>Bài 5: Tìm số số chẵn cuối cùng</h3>
+        <div class="form-group">
+            <button class="btn btn-success mt-2" id="btnSoChanCuoiCung">Tìm số chẵn cuối cùng</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua5">
+        </div>
+        <hr>
+        <h3>Bài 6: Đổi chỗ </h3>
+        <div class="form-group">
+            <div class="row d-flex flex-row justify-content-center align-item-center">
+                <div class="col-md-6">
+                    <input type="number" class="form-control" placeholder="Nhập số vị trí 1" id="nhapViTri1" />
+                </div>
+                <div class="col-md-6">
+                    <input type="number" class="form-control" placeholder="Nhập số vị trí 2" id="nhapViTri2" />
+                </div>
+            </div>
+            <button class="btn btn-success mt-2" id="btnĐoiCho">Đổi chỗ</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua6">
+        </div>
+        <hr>
+        <h3>Bài 7: Sắp xếp tăng dần</h3>
+        <div class="form-group">
+            <button class="btn btn-success mt-2" id="btnSapXepTang">Sắp xếp</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua7">
+        </div>
+        <hr>
+        <h3>Bài 8: Tìm số nguyên tố đầu tiên trong mảng</h3>
+        <div class="form-group">
+            <button class="btn btn-success mt-2" id="btnTimSoNguyenTo">Tìm số nguyên tố</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua8">
+        </div>
+        <hr>
+        <h3>Bài 9: Đếm số nguyên trong mảng</h3>
+        <div class="form-group">
+            <div class="row gap-3 mx-1">
+                <input type="number" class="form-control w-25" id="soNhap2" />
+                <button class="btn btn-success" style="width: 100px;" id="btnThemSo2">Thêm số</button>
+            </div>
+            <div class="alert alert-success my-2" id="ketQua9a">
+            </div>
+            <button class="btn btn-success mt-2" id="btnDemSoNguyen">Đếm số nguyên</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua9b">
+        </div>
+        <hr>
+        <h3>Bài 10: So sánh số lượng số âm và số dương</h3>
+        <div class="form-group">
+            <button class="btn btn-success mt-2" id="btnSoSanh">So sánh</button>
+        </div>
+        <div class="alert alert-success my-2" id="ketQua10">
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+    <script type=module src="JS/array.js"></script>
+</body>
+
+</html>
